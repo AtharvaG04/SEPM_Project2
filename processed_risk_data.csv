@@ -1,0 +1,91 @@
+age,city,weight,height,BMI_clean,salary,gender,qualification,employment_status,covid_vaccine,marital_status,favourite_dish,diet,course,region,nutri_calories,nutri_fat,nutri_protein,nutri_carbs,health_risk_score,risk_category
+31.0,Karachi,73.0,165.0,26.813590449954088,10000.0,Male,Bachelors,Self Emplyed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.2505581803607093,Medium Risk
+21.0,Turkey,70.0,170.0,24.221453287197235,3000.0,Male,Intermediate,Unemployed,Yes,Other,Biryani,non vegetarian,main course,South,500,18,22,60,-0.15614959692261018,Medium Risk
+41.0,Faisalabad,72.5,156.0,29.79125575279421,35000.0,Male,Bachelors,Employed,Yes,Single,Daal,vegetarian,main course,North,230,7,12,30,-0.1423178872385762,Medium Risk
+22.0,Rawalpindi,75.0,155.0,31.217481789802285,50000.0,Male,Bachelors,Self Emplyed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.3402813621056102,High Risk
+26.0,Harbin,75.0,179.0,23.40750912892856,35000.0,Male,Masters,Unemployed,Yes,Single,Daal,vegetarian,main course,North,230,7,12,30,-0.876341453831926,Low Risk
+37.0,Peshawar,96.0,165.0,35.26170798898072,55000.0,Male,PhD,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.9580930882709903,High Risk
+23.0,Lodhran,71.7,178.2,22.57895074954559,20000.0,Male,Bachelors,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,-0.06102873919736079,Medium Risk
+31.0,Haripur,70.0,167.0,25.099501595611173,120000.0,Male,PhD,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.28653358226793435,High Risk
+23.0,Islamabad,65.0,178.0,20.515086478979924,5000.0,Male,Bachelors,Self Emplyed,No,Single,Saag,vegetarian,main course,North,180,9,8,20,-1.144281676328037,Low Risk
+33.0,Karachi,86.0,177.0,27.450604870886398,10000.0,Male,Bachelors,Unemployed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.3377903499898918,High Risk
+27.0,Faisalabad,69.0,167.64,24.55239070257755,20000.0,Male,Bachelors,Unemployed,Yes,Married,Naan Haleem,vegetarian,main course,North,650,25,32,80,0.5062927996045319,High Risk
+22.0,Bhakkar,65.5,155.44,27.109139026326474,15000.0,Male,Bachelors,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.13620617275722682,Medium Risk
+31.0,Lahore,80.0,173.0,26.729927495071667,50000.0,Male,Masters,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.36752231502630023,High Risk
+26.0,Sargodha,65.2,162.3,24.752014802615964,88000.0,Male,PhD,Employed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,0.009178983601602714,Medium Risk
+37.0,Islamabad,90.0,180.0,27.777777777777775,120000.0,Male,PhD,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.5863411282107767,High Risk
+32.0,Lahore,45.0,168.0,15.94387755102041,60000.0,Female,Bachelors,Employed,Yes,Single,Naan Haleem,vegetarian,main course,North,650,25,32,80,0.21765283356224405,Medium Risk
+22.0,Bahawalpur,50.0,5.6,17.161846965417286,5000.0,Male,Bachelors,Unemployed,Yes,Single,Saag,vegetarian,main course,North,180,9,8,20,-1.338643111526224,Low Risk
+30.0,Sialkot,89.0,183.0,26.575890590940304,120000.0,Male,Bachelors,Employed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.21095606821047097,Medium Risk
+20.0,Gujarkhan,39.4,198.12,10.037824151913917,1000.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.8884928754126387,Low Risk
+37.0,Charsadda,80.0,174.0,26.42356982428326,40000.0,Male,PhD,Unemployed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.5190730689379741,High Risk
+34.0,Dublin,64.0,5.3,24.524395395849854,1100.0,Female,Masters,Unemployed,No,Married,Naan Haleem,vegetarian,main course,North,650,25,32,80,0.6994655089206643,High Risk
+29.0,Matli,95.0,172.72,31.844786872964747,100000.0,Male,Bachelors,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.5660050436375474,High Risk
+21.0,Sialkot,59.8,170.68,20.52749313750114,222.22,Male,Bachelors,Unemployed,Yes,Single,Daal,vegetarian,main course,North,230,7,12,30,-1.1583753324922748,Low Risk
+26.0,Mansehra,55.0,155.0,22.892819979188342,20000.0,Male,Masters,Unemployed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,-0.08317347028798625,Medium Risk
+33.0,Sharjah,75.7,164.59,27.944026792806714,15000.0,Female,Bachelors,Unemployed,Yes,Married,Saag,vegetarian,main course,North,180,9,8,20,-0.4973136345724429,Low Risk
+25.0,Hyderabad,70.0,5.8,22.398148905162923,10000.0,Male,Bachelors,Unemployed,No,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.1355402061270757,Medium Risk
+20.0,Gilgit,56.0,182.88,16.743860648215122,20000.0,Male,Bachelors,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,-0.43426155519541254,Low Risk
+32.0,Rahim yar khan,83.0,180.0,25.61728395061728,40632.0,Male,Masters,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.3400483330886725,High Risk
+22.0,Jamshoro,82.0,13.716,24.752014802615964,20000.0,Male,Bachelors,Self Emplyed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.1020000622654055,Medium Risk
+34.0,Dubai,93.0,170.68,31.9240277890904,240000.0,Male,Bachelors,Employed,Yes,Married,Daal,vegetarian,main course,North,230,7,12,30,-0.23093926421666378,Low Risk
+31.0,Wahcantt,131.277,170.688,45.0591156815817,250000.0,Female,PhD,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,1.2779946794595831,High Risk
+36.0,North Waziristan,72.5,182.0,21.887453206134523,110000.0,Male,PhD,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.2659541534145464,High Risk
+27.0,Bahawalpur,78.0,172.25,26.28912561272832,5500.0,Male,Masters,Employed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.2344471585416288,Medium Risk
+29.0,Haripur,74.5,164.3,27.59822467473918,15000.0,Male,Bachelors,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.35506403053926855,High Risk
+25.0,Faisalabad,50.0,158.496,19.90368050427093,5000.0,Female,Masters,Unemployed,No,Single,Saag,vegetarian,main course,North,180,9,8,20,-1.1190627425203314,Low Risk
+35.0,Khushab,70.0,161.54,26.82488587275663,50000.0,Female,Masters,Unemployed,Yes,Married,Naan Haleem,vegetarian,main course,North,650,25,32,80,0.8415333621660858,High Risk
+24.0,Khuzdar,70.2,173.736,23.257202562419902,10000.0,Male,Bachelors,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.0004570687830238451,Medium Risk
+35.0,Islamabad,62.0,163.0,23.335466144755166,40000.0,Female,PostDoc,Employed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.3100870600223806,High Risk
+33.0,Sarai alamgir,73.7,177.2,23.471457179399646,28000.0,Male,Intermediate,Unemployed,Yes,Married,Saag,vegetarian,main course,North,180,9,8,20,-0.7194811953817216,Low Risk
+23.0,Faisalabad,80.0,170.0,27.68166089965398,40000.0,Male,Intermediate,Self Emplyed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.19244001938116595,Medium Risk
+28.0,Islamabad,58.0,163.0,21.829952199932254,39860.0,Male,Masters,Employed,Yes,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.04073979349551544,Medium Risk
+23.0,Okara,30.0,182.88,8.969925347258101,10000.0,Female,Masters,Self Emplyed,Yes,Single,Naan Haleem,vegetarian,main course,North,650,25,32,80,-0.3789196585114212,Low Risk
+19.0,Mirpur,68.5,182.0,20.679869580968482,5000.0,Male,Intermediate,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.387661482485446,Low Risk
+37.5,Lahore,90.0,178.0,28.40550435551067,65000.0,Male,Masters,Employed,Yes,Married,Saag,vegetarian,main course,North,180,9,8,20,-0.3493140668393153,Low Risk
+29.0,Timergara,86.0,5.0,37.02785183348144,105000.0,Male,Bachelors,Employed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.7023453408988835,High Risk
+39.0,Glasgow,73.0,152.4,31.430618416792388,286136.5,Female,Masters,Employed,Yes,Married,Saag,vegetarian,main course,North,180,9,8,20,-0.15735434464442005,Medium Risk
+26.0,Sargodha,55.0,170.18,18.99090454451793,30000.0,Female,Masters,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,-0.15587476585865623,Medium Risk
+24.0,Peshawar,45.3,7.3,9.150030810226129,2000.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.8214135078679637,Low Risk
+21.0,Multan,95.5,5.8,30.557474577757986,5000.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,0.15858187000412383,Medium Risk
+29.0,Chitral,77.0,175.0,25.142857142857142,198000.0,Male,PhD,Employed,Yes,Other,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.2330976750434658,Medium Risk
+28.0,Mustak Ali,84.0,155.448,34.762340446121364,3000.0,Male,Masters,Unemployed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.5620150165631573,High Risk
+24.0,Khairpur Mirs,55.0,165.0,20.202020202020204,7000.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.2724240594076026,Low Risk
+42.0,Karachi,95.5,173.736,31.639071861981492,120000.0,Male,Bachelors,Unemployed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.7959984321472688,High Risk
+28.0,Faisalabad,82.0,182.0,24.755464315903875,55000.0,Male,Masters,Employed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.18605981019801507,Medium Risk
+30.0,Hyderabad,54.0,161.5,20.70373529891018,8000.0,Male,Bachelors,Unemployed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,-0.08073361595071658,Medium Risk
+21.0,Bhakkar,56.0,179.832,17.31625921676945,8000.0,Male,Bachelors,Unemployed,No,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.49915378828118795,Low Risk
+24.0,Quetta,112.0,152.5,48.15909701693094,3000.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,1.1162978835013857,High Risk
+31.0,Lahore,76.5,168.91,26.813327412623504,300000.0,Male,Bachelors,Self Emplyed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.2505451144126775,Medium Risk
+27.0,Faisalabad,78.0,170.68,26.77499104891453,30000.0,Male,Masters,Employed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.25858172729500334,High Risk
+33.0,Multan,86.3,182.88,25.803485248945805,10300.0,Male,Masters,Unemployed,Yes,Single,Saag,vegetarian,main course,North,180,9,8,20,-0.6036415254083866,Low Risk
+21.5,Okara,45.0,172.3,15.158001959761231,1000.0,Male,Bachelors,Unemployed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,-0.5924642973816778,Low Risk
+34.0,Lahore,57.0,155.448,23.588731017010925,3000.0,Female,Masters,Unemployed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.17375286099893478,Medium Risk
+22.0,Karachi,62.2,166.3,22.490850888189737,20000.0,Female,Bachelors,Unemployed,Yes,Married,Daal,vegetarian,main course,North,230,7,12,30,-1.033053994544984,Low Risk
+22.0,Peshawar,65.2,70.8,21.2,15000.0,Male,Bachelors,Employed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.27844057250142096,Low Risk
+20.0,Karachi,52.6,158.496,20.93867189049302,2000.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.3470111407127958,Low Risk
+35.0,Karachi,75.0,173.0,25.05930702662969,10000.0,Male,Masters,Self Emplyed,Yes,Other,Biryani,non vegetarian,main course,South,500,18,22,60,0.27459607409006803,High Risk
+35.0,Kandhkot,70.0,8.5,24.752014802615964,41531.5,Male,Masters,Employed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.25933183680237126,High Risk
+23.0,Rawalpindi,71.3,183.0,21.29057302397802,50000.0,Male,Bachelors,Unemployed,Yes,Other,Biryani,non vegetarian,main course,South,500,18,22,60,-0.2461467446027015,Low Risk
+22.0,Peshawar,94.254,6.1,27.265294609421076,25600.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,0.02284299051466271,Medium Risk
+51.0,Islamabad,95.0,175.0,31.020408163265305,100000.0,Male,Masters,Employed,Yes,Married,Biryani,non vegetarian,main course,South,500,18,22,60,1.0154201806843988,High Risk
+27.0,Abbottabad,75.0,152.4,32.29173125012917,60000.0,Male,Bachelors,Employed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,0.4114967949313138,High Risk
+22.0,Lahore,75.5,204.216,18.103703195847274,3500.0,Male,Masters,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.43224403851302273,Low Risk
+34.0,Faisalabad,48.0,162.0,18.289894833104707,135000.0,Female,PhD,Unemployed,Yes,Single,Saag,vegetarian,main course,North,180,9,8,20,-0.9490720460263529,Low Risk
+32.0,Islamabad,60.0,167.64,21.349904958763087,115000.0,Female,Masters,Employed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,0.006953325157822765,Medium Risk
+40.0,Karachi,80.0,175.2854,26.03745299550869,3000.0,Male,Bachelors,Self Emplyed,Yes,Other,Biryani,non vegetarian,main course,South,500,18,22,60,0.46215767832918153,High Risk
+23.0,Dadu,64.0,64.34,24.752014802615964,3000.0,Male,Bachelors,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.07420530079865345,Medium Risk
+30.0,Peshawar,54.0,162.56,20.434611181722364,30000.0,Female,Masters,Unemployed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,-0.09410191512516379,Medium Risk
+45.0,Lahore,65.0,155.7528,26.79425159547229,60000.0,Male,Bachelors,Employed,Yes,Married,Daal,vegetarian,main course,North,230,7,12,30,-0.18001010798563088,Low Risk
+33.0,Quetta,70.0,170.0,24.221453287197235,60000.0,Male,Bachelors,Employed,Yes,Married,Saag,vegetarian,main course,North,180,9,8,20,-0.6822263686739684,Low Risk
+38.0,Lahore,70.0,177.0,22.34351559258195,80000.0,Male,Bachelors,Self Emplyed,No,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,0.34419782748080385,High Risk
+18.0,Faisalabad,48.8,158.4,19.449545964697478,6000.0,Male,Bachelors,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,-0.35545059718873173,Low Risk
+22.0,Dharki,163.0,170.0,56.40138408304499,8000.0,Male,Bachelors,Unemployed,Yes,Single,Saag,vegetarian,main course,North,180,9,8,20,0.610516544385223,High Risk
+39.0,Multan,44.6,144.78,21.277358651978002,4000.0,Female,Masters,Self Emplyed,Yes,Single,Naan Haleem,vegetarian,main course,North,650,25,32,80,0.6771480909414256,High Risk
+35.0,Khushab,60.0,180.34,18.448757389480658,87000.0,Male,Masters,Self Emplyed,Yes,Single,Daal,vegetarian,main course,North,230,7,12,30,-0.8725064612429878,Low Risk
+30.0,Islamabad,69.0,162.56,26.11089206553413,90000.0,Male,Masters,Employed,Yes,Single,Biryani,non vegetarian,main course,South,500,18,22,60,0.18785802902965554,Medium Risk
+22.0,Mansehra,70.0,173.0,23.38868655818771,5000.0,Male,Bachelors,Unemployed,Yes,Single,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,-0.048601202286310985,Medium Risk
+36.0,Rawalpindi,86.0,165.0,31.58861340679523,105000.0,Male,Masters,Employed,Yes,Married,Daal,vegetarian,main course,North,230,7,12,30,-0.19201090066489218,Low Risk
+20.0,Islamabad,54.6,162.8,20.600788414056225,35000.0,Female,Bachelors,Unemployed,No,Married,Karahi Ghosht,non vegetarian,main course,West,420,28,28,8,-0.2426749935495332,Low Risk
+32.0,Karachi,67.0,147.402,30.8367109753991,3000.0,Female,Bachelors,Unemployed,No,Married,Biryani,non vegetarian,main course,South,500,18,22,60,0.4781948562608486,High Risk
+55.0,Jhelum,85.0,160.0,33.20312499999999,100000.0,Female,Bachelors,Self Emplyed,Yes,Married,Saag,vegetarian,main course,North,180,9,8,20,0.3754081965436089,High Risk

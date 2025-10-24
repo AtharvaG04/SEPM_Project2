@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+.env
+.env.*
+.venv/
+venv/
+
+# Jupyter / tests
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Dist / caches
+build/
+dist/
+.cache/
+
+# Misc
+*.swp
+*.swo
